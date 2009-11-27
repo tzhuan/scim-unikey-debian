@@ -1,0 +1,6 @@
+scim-unikey (0.3.1+debian-1) unstable; urgency=low
+
+  * Initial release (Closes: #558212).
+
+ -- Lê Quốc Tuấn <mr.lequoctuan@gmail.com>  Fri, 27 Nov 2009 09:03:00 +0700
+

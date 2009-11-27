@@ -1,0 +1,21 @@
+#! /bin/sh /usr/share/dpatch/dpatch-run
+## ukengine_Makefile.am.dpatch by  <zj3t3mju@zj3t3mju-desktop.lequoctuan.ath.cx>
+##
+## All lines beginning with `## DP:' are a description of the patch.
+## DP: Make ukengine be a static lib.
+
+@DPATCH@
+diff -urNad scim-unikey-0.3.1~/ukengine/Makefile.am scim-unikey-0.3.1/ukengine/Makefile.am
+--- scim-unikey-0.3.1~/ukengine/Makefile.am	2009-07-15 14:26:20.000000000 +0700
++++ scim-unikey-0.3.1/ukengine/Makefile.am	2009-11-26 12:29:12.000000000 +0700
+@@ -1,9 +1,6 @@
+ EXTRA_DIST                  = diff README COPYING
+ 
+-unikey_scimdir              = ${libdir}
+-unikey_scim_LTLIBRARIES     = libunikey-scim.la
+-
+-libunikey_scim_la_LDFLAGS= -version-info $(UNIKEY_CURRENT):$(UNIKEY_REVISION):$(UNIKEY_AGE)
++noinst_LTLIBRARIES     	    = libunikey-scim.la
+ 
+ libunikey_scim_la_SOURCES = \
+ 	byteio.cpp \
