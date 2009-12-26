@@ -23,7 +23,7 @@ config.status: configure
 #	cp -f /usr/share/misc/config.guess config.guess
 #endif
 
-	autoreconf -is
+	autoreconf -is --force
 	dh_auto_configure -- LDFLAGS="-Wl,--as-needed"
 
 build: build-stamp

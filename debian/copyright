@@ -10,6 +10,7 @@ Upstream Author
 Copyright
 
     Copyright (C) 2008-2009 Lê Quốc Tuấn
+    Copyright (C) 2008-2009 Ubuntu-VN <http://www.ubuntu-vn.org>
 
 License:
 
@@ -29,13 +30,13 @@ License:
     License along with this package; if not, write to the Free Software
     Foundation, Inc., 51 Franklin St, Fifth Floor, Boston, MA  02110-1301 USA
 
-On Debian systems, the complete text of the GNU Lesser General
-Public License can be found in `/usr/share/common-licenses/LGPL'.
-
-* ukengine: main code in LGPL and others in GPL
+* ukengine: main code in LGPL-2+ and others in GPL-2+
 
     Copyright (C) 2000-2005 Pham Kim Long
 
 On Debian systems, the complete text of the GNU Lesser General
-Public License can be found in `/usr/share/common-licenses/LGPL'.
+Public License can be found in `/usr/share/common-licenses/LGPL-2'.
+
+On Debian systems, the complete text of the GNU General
+Public License can be found in `/usr/share/common-licenses/GPL-2'.
 
