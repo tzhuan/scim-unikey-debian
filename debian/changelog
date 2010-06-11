@@ -1,3 +1,10 @@
+scim-unikey (0.3.1+debian-2.1) unstable; urgency=low
+
+  * Non-maintainer upload.
+  * Build-Depends: s/cvs/autopoint/ (Closes: #572479).
+
+ -- Gilles Filippini <pini@debian.org>  Fri, 11 Jun 2010 22:46:28 +0200
+
 scim-unikey (0.3.1+debian-2) unstable; urgency=low
 
   * Fix build error (Closes: #561911,#562344).
