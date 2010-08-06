@@ -2,8 +2,8 @@ Source: scim-unikey
 Section: utils
 Priority: extra
 Maintainer: Lê Quốc Tuấn <mr.lequoctuan@gmail.com>
-Build-Depends: dpatch, debhelper (>= 7), autotools-dev, pkg-config, libscim-dev, autoconf, automake, autopoint, gettext, libtool
-Standards-Version: 3.8.3
+Build-Depends: debhelper (>= 7), autotools-dev, pkg-config, libscim-dev, autoconf, automake, autopoint, gettext, libtool, libltdl-dev
+Standards-Version: 3.9.1
 Homepage: http://scim-unikey.googlecode.com/
 
 Package: scim-unikey

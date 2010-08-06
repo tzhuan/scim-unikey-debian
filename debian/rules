@@ -11,8 +11,6 @@ else
 CROSS= --build $(DEB_BUILD_GNU_TYPE)
 endif
 
-include /usr/share/dpatch/dpatch.make
-
 config.status: configure
 	dh_testdir
 	# Add here commands to configure the package.
@@ -28,7 +26,7 @@ config.status: configure
 
 build: build-stamp
 
-build-stamp: patch-stamp config.status 
+build-stamp: config.status 
 	dh_testdir
 
 	# Add here commands to compile the package.
@@ -37,7 +35,7 @@ build-stamp: patch-stamp config.status
 
 	touch $@
 
-clean: unpatch
+clean:
 	dh_testdir
 	dh_testroot
 	rm -f build-stamp 
