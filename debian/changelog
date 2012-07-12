@@ -1,3 +1,11 @@
+scim-unikey (0.3.1+debian-3.1) unstable; urgency=low
+
+  * Non-maintainer upload.
+  * Fix FTBFS with GTK3. (Closes: #678752)
+    Add patches/support_gtk3.
+
+ -- Nobuhiro Iwamatsu <iwamatsu@debian.org>  Fri, 13 Jul 2012 00:44:23 +0900
+
 scim-unikey (0.3.1+debian-3) unstable; urgency=low
 
   * Build-Depends: libltdl-dev (Closes: #590402).
