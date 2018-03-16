@@ -25,6 +25,8 @@ config.status: configure
 	dh_auto_configure -- LDFLAGS="-Wl,--as-needed"
 
 build: build-stamp
+build-arch: build-stamp
+build-indep: build-stamp
 
 build-stamp: config.status 
 	dh_testdir
@@ -74,4 +76,4 @@ binary-arch: install
 	dh_builddeb
 
 binary: binary-indep binary-arch
-.PHONY: build clean binary-indep binary-arch binary install
+.PHONY: build build-arch build-indep clean binary-indep binary-arch binary install
