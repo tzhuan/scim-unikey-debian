@@ -11,6 +11,8 @@ Build-Depends:
  pkg-config,
 Standards-Version: 4.6.0
 Homepage: http://scim-unikey.googlecode.com/
+Vcs-Git: https://salsa.debian.org/debian/scim-unikey.git
+Vcs-Browser: https://salsa.debian.org/debian/scim-unikey
 
 Package: scim-unikey
 Architecture: any
