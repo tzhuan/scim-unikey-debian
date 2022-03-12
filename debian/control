@@ -2,16 +2,28 @@ Source: scim-unikey
 Section: utils
 Priority: extra
 Maintainer: Lê Quốc Tuấn <mr.lequoctuan@gmail.com>
-Build-Depends: debhelper (>= 7), autotools-dev, pkg-config, libscim-dev, autoconf, automake, autopoint, gettext, libtool, libltdl-dev
+Build-Depends:
+ autoconf,
+ automake,
+ autopoint,
+ autotools-dev,
+ debhelper (>= 7),
+ gettext,
+ libltdl-dev,
+ libscim-dev,
+ libtool,
+ pkg-config,
 Standards-Version: 3.9.1
 Homepage: http://scim-unikey.googlecode.com/
 
 Package: scim-unikey
 Architecture: any
-Depends: ${shlibs:Depends}, ${misc:Depends}, scim | skim
+Depends:
+ scim | skim,
+ ${misc:Depends},
+ ${shlibs:Depends},
 Description: Vietnamese Input Method Engine for SCIM using Unikey Engine
  Smart Common Input Method (SCIM) is an input method (IM) platform.
  .
  Scim-Unikey is a Vietnamese input method for SCIM
  Use Unikey engine to process keyevent
-
