@@ -3,11 +3,7 @@ Section: utils
 Priority: extra
 Maintainer: Lê Quốc Tuấn <mr.lequoctuan@gmail.com>
 Build-Depends:
- autoconf,
- automake,
- autopoint,
- autotools-dev,
- debhelper (>= 7),
+ debhelper-compat (= 13),
  gettext,
  libltdl-dev,
  libscim-dev,
