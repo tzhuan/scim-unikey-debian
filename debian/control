@@ -1,6 +1,6 @@
 Source: scim-unikey
 Section: utils
-Priority: extra
+Priority: optional
 Maintainer: Lê Quốc Tuấn <mr.lequoctuan@gmail.com>
 Build-Depends:
  debhelper-compat (= 13),
