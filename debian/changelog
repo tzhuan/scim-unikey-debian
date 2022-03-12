@@ -10,8 +10,9 @@ scim-unikey (0.3.1+debian-4) unstable; urgency=medium
     + Drop disappeared package reference skim.
     + Add Vcs-* fields.
   * debian/rules: Rewrite with dh sequencer.
+  * debian/not-installed: Remove .la files.
 
- -- Boyuan Yang <byang@debian.org>  Sat, 12 Mar 2022 17:50:38 -0500
+ -- Boyuan Yang <byang@debian.org>  Sat, 12 Mar 2022 17:55:07 -0500
 
 scim-unikey (0.3.1+debian-3.2) unstable; urgency=medium
 
