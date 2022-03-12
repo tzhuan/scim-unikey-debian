@@ -1,7 +1,7 @@
 Source: scim-unikey
 Section: utils
 Priority: optional
-Maintainer: Lê Quốc Tuấn <mr.lequoctuan@gmail.com>
+Maintainer: Debian QA Group <packages@qa.debian.org>
 Build-Depends:
  debhelper-compat (= 13),
  gettext,
