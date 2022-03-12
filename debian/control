@@ -15,7 +15,7 @@ Homepage: http://scim-unikey.googlecode.com/
 Package: scim-unikey
 Architecture: any
 Depends:
- scim | skim,
+ scim,
  ${misc:Depends},
  ${shlibs:Depends},
 Description: Vietnamese Input Method Engine for SCIM using Unikey Engine
