@@ -1,3 +1,23 @@
+scim-unikey (1.0.0-1) UNRELEASED; urgency=medium
+
+  * QA upload.
+  * New upstream release.
+    - Built against scim 1.5.0; the setup program is ported to GTK 4.
+    - Includes the GCC 6 and GTK 3 fixes and builds libunikey-scim as
+      a private convenience library, as the Debian patches did.
+    - Installs no libtool archives.
+  * Drop all patches, applied upstream or obsolete.
+  * Build-depend on libgtk-4-dev, libscim-dev (>= 1.5.0) and pkgconf
+    instead of libltdl-dev, libtool and pkg-config, and depend on
+    scim (>= 1.5.0), whose module directory it installs into.
+  * Point Homepage and debian/copyright to GitHub, and add a
+    debian/watch file.
+  * debian/copyright: the main source and setup module are GPL-2 now,
+    as upstream's README and COPYING say.
+  * Simplify debian/rules and drop debian/not-installed.
+
+ -- Tz-Huan Huang <tzhuan@gmail.com>  Fri, 25 Dec 2026 23:00:00 +0900
+
 scim-unikey (0.3.1+debian-4) unstable; urgency=medium
 
   * QA upload.
