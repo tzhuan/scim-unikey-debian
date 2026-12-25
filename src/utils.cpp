@@ -4,7 +4,7 @@
    Copyright (C) 2008-2009 Ubuntu-VN <http://www.ubuntu-vn.org>
    Author: Le Quoc Tuan <mr.lequoctuan@gmail.com>
    Home: http://scim-unikey.googlecode.com
-   License: GNU LESSER GENERAL PUBLIC LICENSE v2.1
+   License: GNU GENERAL PUBLIC LICENSE v2
 */
 
 #include <scim.h>
@@ -12,11 +12,10 @@
 
 const char *getMacroFile()
 {
-	scim::String s;
-	bool t;
+	// Static: the returned pointer must outlive this call.
+	static scim::String s;
 
-	s = getenv("HOME");
-	s.append(SCIM_IMENGINE_UNIKEY_MACROPATH);
+	s = scim::scim_get_user_data_dir() + SCIM_IMENGINE_UNIKEY_MACROPATH;
 
 	int k=s.length()-1;
 	if ((s.at(0)=='\"' && s.at(k)=='\"'))
