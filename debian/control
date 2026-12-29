@@ -1,6 +1,5 @@
 Source: scim-unikey
 Section: utils
-Priority: optional
 Maintainer: Debian QA Group <packages@qa.debian.org>
 Build-Depends:
  debhelper-compat (= 13),
@@ -8,7 +7,7 @@ Build-Depends:
  libgtk-4-dev,
  libscim-dev (>= 1.5.0),
  pkgconf,
-Standards-Version: 4.6.0
+Standards-Version: 4.7.4
 Homepage: https://github.com/scim-im/scim-unikey
 Vcs-Git: https://salsa.debian.org/debian/scim-unikey.git
 Vcs-Browser: https://salsa.debian.org/debian/scim-unikey
@@ -19,8 +18,10 @@ Depends:
  scim (>= 1.5.0),
  ${misc:Depends},
  ${shlibs:Depends},
-Description: Vietnamese Input Method Engine for SCIM using Unikey Engine
+Description: Vietnamese input method engine for SCIM using Unikey
  Smart Common Input Method (SCIM) is an input method (IM) platform.
  .
- Scim-Unikey is a Vietnamese input method for SCIM
- Use Unikey engine to process keyevent
+ scim-unikey is a Vietnamese input method engine for SCIM.  It uses the
+ Unikey engine to process key events, offers the Telex, VNI and Simple
+ Telex input methods, and can output Unicode, TCVN3, VNI Windows, VIQR
+ and other encodings.  A GTK setup module is included.

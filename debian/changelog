@@ -15,8 +15,14 @@ scim-unikey (1.0.0-1) unstable; urgency=medium
   * debian/copyright: the main source and setup module are GPL-2 now,
     as upstream's README and COPYING say.
   * Simplify debian/rules and drop debian/not-installed.
+  * Convert debian/copyright to the machine-readable format, and list
+    the ukengine licences per file, the po/*.po and debian/ holders and
+    the autotools and gettext files.
+  * Rewrite the package description.
+  * Add debian/upstream/metadata.
+  * Bump Standards-Version to 4.7.4; drop the default Priority field.
 
- -- Tz-Huan Huang <tzhuan@gmail.com>  Sun, 27 Dec 2026 10:32:19 +0900
+ -- Tz-Huan Huang <tzhuan@gmail.com>  Wed, 30 Dec 2026 14:40:13 +0900
 
 scim-unikey (0.3.1+debian-4) unstable; urgency=medium
 

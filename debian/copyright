@@ -1,36 +1,285 @@
-This package was debianized by Lê Quốc Tuấn <mr.lequoctuan@gmail.com>
-on Wed, 25 Nov 2009 23:50:00 +0700.
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: scim-unikey
+Upstream-Contact: https://github.com/scim-im/scim-unikey/issues
+Source: https://github.com/scim-im/scim-unikey
 
-It was downloaded from
-    https://github.com/scim-im/scim-unikey/releases
+Files: *
+Copyright: 2008-2009 Ubuntu-VN <http://www.ubuntu-vn.org>
+           2008-2009 Lê Quốc Tuấn <mr.lequoctuan@gmail.com>
+           2016 marguerite <i@marguerite.su>
+           2026 Tz-Huan Huang <tzhuan@gmail.com>
+License: GPL-2
+Comment: Upstream's README states "License: GPL-2.0" and the source
+ headers "GNU GENERAL PUBLIC LICENSE v2"; scim-unikey.spec.in still says
+ "LGPL 2", which is outdated.
 
-Upstream Author
-    Lê Quốc Tuấn <mr.lequoctuan@gmail.com>
+Files: ukengine/*
+Copyright: 1998-2005 Pham Kim Long <unikey@gmail.com>
+           2009 Lê Quốc Tuấn <mr.lequoctuan@gmail.com>
+License: LGPL-2
+Comment: ukengine is taken from x-unikey and modified (see ukengine/diff).
+ Files without a notice of their own are covered by ukengine/COPYING, as
+ ukengine/README says.
 
-Copyright
+Files: ukengine/inputproc.*
+       ukengine/mactab.*
+       ukengine/ukengine.*
+       ukengine/usrkeymap.*
+       ukengine/vnlexi.h
+Copyright: 2000-2005 Pham Kim Long <unikey@gmail.com>
+License: LGPL-2+
 
-    Copyright (C) 2008-2009 Lê Quốc Tuấn
-    Copyright (C) 2008-2009 Ubuntu-VN <http://www.ubuntu-vn.org>
+Files: ukengine/charset.*
+       ukengine/convert.cpp
+       ukengine/data.cpp
+       ukengine/error.cpp
+       ukengine/keycons.h
+       ukengine/pattern.*
+       ukengine/unikey.*
+       ukengine/vnconv.h
+Copyright: 1998-2005 Pham Kim Long <unikey@gmail.com>
+License: GPL-2+
 
-License:
+Files: po/*.po
+Copyright: 2016 Free Software Foundation, Inc.
+           2009 Lê Quốc Tuấn <mr.lequoctuan@gmail.com>
+           2016 marguerite <marguerite@opensuse.org>
+License: GPL-2
 
-* scim-unikey main source and setup module: GPL-2 (see README and COPYING)
+Files: configure
+Copyright: 1992-2023 Free Software Foundation, Inc.
+License: FSFUL
 
-    This package is free software; you can redistribute it and/or
-    modify it under the terms of the GNU General Public License
-    version 2 as published by the Free Software Foundation.
+Files: m4/*.m4 build-aux/config.rpath
+Copyright: 1995-2024 Free Software Foundation, Inc.
+License: FSFULLR
 
-    This package is distributed in the hope that it will be useful,
-    but WITHOUT ANY WARRANTY; without even the implied warranty of
-    MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU
-    General Public License for more details.
+Files: Makefile.in */Makefile.in
+Copyright: 1994-2024 Free Software Foundation, Inc.
+License: FSFULLRWD
 
-* ukengine: main code in LGPL-2+ and others in GPL-2+
+Files: aclocal.m4
+Copyright: 1996-2024 Free Software Foundation, Inc.
+           2004 Scott James Remnant <scott@netsplit.com>
+           2012-2015 Dan Nicholson <dbn.lists@gmail.com>
+License: FSFULLRWD and GPL-2+ with Autoconf exception
+Comment: The PKG_* macros come from pkg-config's pkg.m4, which is under
+ GPL-2+ with Autoconf exception; the rest is FSFULLRWD.
 
-    Copyright (C) 2000-2005 Pham Kim Long
+Files: build-aux/ltmain.sh
+Copyright: 1996-2024 Free Software Foundation, Inc.
+           2004-2024 Bootstrap Authors
+License: GPL-2+ or Expat, and GPL-2+ with Libtool exception
+Comment: The libtool part is GPL-2+ with Libtool exception; the shell
+ helper functions from the Bootstrap project are under Expat or GPL-2+.
 
-On Debian systems, the complete text of the GNU Lesser General
-Public License can be found in `/usr/share/common-licenses/LGPL-2'.
+Files: build-aux/compile build-aux/depcomp build-aux/missing
+Copyright: 1996-2024 Free Software Foundation, Inc.
+License: GPL-2+ with Autoconf exception
 
-On Debian systems, the complete text of the GNU General
-Public License can be found in `/usr/share/common-licenses/GPL-2'.
+Files: build-aux/config.guess build-aux/config.sub
+Copyright: 1992-2024 Free Software Foundation, Inc.
+License: GPL-3+ with Autoconf exception
+
+Files: build-aux/install-sh
+Copyright: 1994 X Consortium
+License: X11 and public-domain
+Comment: "FSF changes to this file are in the public domain."
+
+Files: po/Makefile.in.in
+Copyright: 1995-2000 Ulrich Drepper <drepper@gnu.ai.mit.edu>
+           2000-2020 Free Software Foundation, Inc.
+License: FSFAP
+
+Files: po/remove-potcdate.sin
+Copyright: 2002 Free Software Foundation, Inc.
+License: FSFAP
+
+Files: po/Rules-quot po/insert-header.sin po/quot.sed po/boldquot.sed
+       po/en@quot.header po/en@boldquot.header
+Copyright: 2001-2017 Free Software Foundation, Inc.
+License: FSF-unlimited
+
+Files: debian/*
+Copyright: 2009-2010 Lê Quốc Tuấn <mr.lequoctuan@gmail.com>
+           2010 Gilles Filippini
+           2012 Nobuhiro Iwamatsu
+           2018 James Cowgill
+           2022 Boyuan Yang
+           2026 Tz-Huan Huang <tzhuan@gmail.com>
+License: GPL-2
+
+License: GPL-2
+ This package is free software; you can redistribute it and/or modify
+ it under the terms of the GNU General Public License version 2 as
+ published by the Free Software Foundation.
+ .
+ This package is distributed in the hope that it will be useful,
+ but WITHOUT ANY WARRANTY; without even the implied warranty of
+ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+ GNU General Public License for more details.
+ .
+ On Debian systems, the complete text of the GNU General Public
+ License version 2 can be found in `/usr/share/common-licenses/GPL-2'.
+
+License: GPL-2+
+ This program is free software; you can redistribute it and/or
+ modify it under the terms of the GNU General Public License
+ as published by the Free Software Foundation; either version 2
+ of the License, or (at your option) any later version.
+ .
+ This program is distributed in the hope that it will be useful,
+ but WITHOUT ANY WARRANTY; without even the implied warranty of
+ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+ GNU General Public License for more details.
+ .
+ On Debian systems, the complete text of the GNU General Public
+ License version 2 can be found in `/usr/share/common-licenses/GPL-2'.
+
+License: LGPL-2
+ This library is free software; you can redistribute it and/or
+ modify it under the terms of the GNU Library General Public License
+ version 2 as published by the Free Software Foundation.
+ .
+ This library is distributed in the hope that it will be useful,
+ but WITHOUT ANY WARRANTY; without even the implied warranty of
+ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU
+ Library General Public License for more details.
+ .
+ On Debian systems, the complete text of the GNU Library General Public
+ License version 2 can be found in `/usr/share/common-licenses/LGPL-2'.
+
+License: LGPL-2+
+ This library is free software; you can redistribute it and/or
+ modify it under the terms of the GNU Lesser General Public
+ License as published by the Free Software Foundation; either
+ version 2 of the License, or (at your option) any later version.
+ .
+ This library is distributed in the hope that it will be useful,
+ but WITHOUT ANY WARRANTY; without even the implied warranty of
+ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU
+ Lesser General Public License for more details.
+ .
+ On Debian systems, the complete text of the GNU Library General Public
+ License version 2 can be found in `/usr/share/common-licenses/LGPL-2'.
+
+License: GPL-2+ with Libtool exception
+ This program is free software; you can redistribute it and/or modify
+ it under the terms of the GNU General Public License as published by
+ the Free Software Foundation; either version 2 of the License, or
+ (at your option) any later version.
+ .
+ As a special exception to the GNU General Public License,
+ if you distribute this file as part of a program or library that
+ is built using GNU Libtool, you may include this file under the
+ same distribution terms that you use for the rest of that program.
+ .
+ On Debian systems, the complete text of the version 2 of GNU General
+ Public License can be found in `/usr/share/common-licenses/GPL-2'.
+
+License: GPL-2+ with Autoconf exception
+ This program is free software; you can redistribute it and/or modify
+ it under the terms of the GNU General Public License as published by
+ the Free Software Foundation; either version 2, or (at your option)
+ any later version.
+ .
+ As a special exception to the GNU General Public License, if you
+ distribute this file as part of a program that contains a
+ configuration script generated by Autoconf, you may include it under
+ the same distribution terms that you use for the rest of that program.
+ .
+ On Debian systems, the complete text of the version 2 of GNU General
+ Public License can be found in `/usr/share/common-licenses/GPL-2'.
+
+License: GPL-3+ with Autoconf exception
+ This file is free software; you can redistribute it and/or modify it
+ under the terms of the GNU General Public License as published by
+ the Free Software Foundation, either version 3 of the License, or
+ (at your option) any later version.
+ .
+ As a special exception to the GNU General Public License, if you
+ distribute this file as part of a program that contains a
+ configuration script generated by Autoconf, you may include it under
+ the same distribution terms that you use for the rest of that
+ program.  This Exception is an additional permission under section 7
+ of the GNU General Public License, version 3 ("GPLv3").
+ .
+ On Debian systems, the complete text of the version 3 of GNU General
+ Public License can be found in `/usr/share/common-licenses/GPL-3'.
+
+License: FSFUL
+ This configure script is free software; the Free Software Foundation
+ gives unlimited permission to copy, distribute and modify it.
+
+License: FSFULLR
+ This file is free software; the Free Software Foundation
+ gives unlimited permission to copy and/or distribute it,
+ with or without modifications, as long as this notice is preserved.
+
+License: FSFULLRWD
+ This file is free software; the Free Software Foundation
+ gives unlimited permission to copy and/or distribute it,
+ with or without modifications, as long as this notice is preserved.
+ .
+ This program is distributed in the hope that it will be useful,
+ but WITHOUT ANY WARRANTY, to the extent permitted by law; without
+ even the implied warranty of MERCHANTABILITY or FITNESS FOR A
+ PARTICULAR PURPOSE.
+
+License: FSF-unlimited
+ This file is free software; the Free Software Foundation gives
+ unlimited permission to use, copy, distribute, and modify it.
+
+License: FSFAP
+ Copying and distribution of this file, with or without modification,
+ are permitted in any medium without royalty provided the copyright
+ notice and this notice are preserved.  This file is offered as-is,
+ without any warranty.
+
+License: Expat
+ Permission is hereby granted, free of charge, to any person obtaining
+ a copy of this software and associated documentation files (the
+ "Software"), to deal in the Software without restriction, including
+ without limitation the rights to use, copy, modify, merge, publish,
+ distribute, sublicense, and/or sell copies of the Software, and to
+ permit persons to whom the Software is furnished to do so, subject to
+ the following conditions:
+ .
+ The above copyright notice and this permission notice shall be
+ included in all copies or substantial portions of the Software.
+ .
+ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+ EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+ MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+ NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE
+ LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
+ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
+ WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+License: public-domain
+ FSF changes to this file are in the public domain.
+
+License: X11
+ Permission is hereby granted, free of charge, to any person obtaining
+ a copy of this software and associated documentation files (the
+ "Software"), to deal in the Software without restriction, including
+ without limitation the rights to use, copy, modify, merge, publish,
+ distribute, sublicense, and/or sell copies of the Software, and to
+ permit persons to whom the Software is furnished to do so, subject to
+ the following conditions:
+ .
+ The above copyright notice and this permission notice shall be included
+ in all copies or substantial portions of the Software.
+ .
+ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
+ OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+ MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+ IN NO EVENT SHALL THE X CONSORTIUM BE LIABLE FOR ANY CLAIM, DAMAGES OR
+ OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE,
+ ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR
+ OTHER DEALINGS IN THE SOFTWARE.
+ .
+ Except as contained in this notice, the name of the X Consortium shall
+ not be used in advertising or otherwise to promote the sale, use or
+ other dealings in this Software without prior written authorization
+ from the X Consortium.
